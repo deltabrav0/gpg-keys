@@ -14,11 +14,11 @@ This repository contains my public GPG key for anyone who needs to verify signed
 
 Right-click and save, or open directly in your browser:
 
-**[publickey.asc](https://raw.githubusercontent.com/deltabrav0/gpg/main/publickey.asc)**
-
+**[publickey.asc](https://raw.githubusercontent.com/deltabrav0/gpg-keys/main/publickey.asc)**
+https://raw.githubusercontent.com/deltabrav0/gpg-keys/refs/heads/main/publickey.asc
 ---
 
 ## 💻 Import Command (CLI)
 
 ```bash
-curl -s https://raw.githubusercontent.com/deltabrav0/gpg/main/publickey.asc | gpg --import
+curl -s https://raw.githubusercontent.com/deltabrav0/gpg-keys/main/publickey.asc | gpg --import
